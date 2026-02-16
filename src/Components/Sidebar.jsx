@@ -1,10 +1,18 @@
 import React from 'react';
 import Typography from '@mui/material/Typography';
-import Divider from '@mui/material/Divider';
 import TextField from '@mui/material/TextField';
+import Checkbox from '@mui/material/Checkbox';
 import gravatar from 'gravatar';
 
-const Sidebar = ({ searchQuery, handleSearchChange, filteredContacts, handleContactClick, selectedContact }) => {
+const Sidebar = ({
+    searchQuery,
+    handleSearchChange,
+    filteredContacts,
+    handleContactClick,
+    handleFocusContact,
+    selectedContacts,
+    focusedContactId,
+}) => {
     
     const getGravatarUrl = (email) => {
         const options = {
@@ -16,27 +24,51 @@ const Sidebar = ({ searchQuery, handleSearchChange, filteredContacts, handleCont
 
     return (
         <>
-            <Typography variant="h3" className="contacts-heading">
-                Contacts
-            </Typography>
-            <Divider style={{ backgroundColor: 'gray', height: '2px', marginBottom: '10px' }} />
+            <div className="sidebar-header">
+                <Typography variant="h4" className="contacts-heading">
+                    Contacts
+                </Typography>
+                <Typography variant="body2" className="contacts-count">
+                    {filteredContacts.length} matches
+                </Typography>
+            </div>
             <TextField
                 variant="outlined"
                 label="Search contacts"
                 value={searchQuery}
                 onChange={handleSearchChange}
-                className="dark-text-field"
+                className="search-field"
                 InputProps={{ style: { color: 'white' } }}
             />
-            <ul style={{ maxHeight: '100%', overflowY: 'auto', scrollbarWidth: 'thin' }} id="style-2">
-                {filteredContacts.map((contact, index) => (
+            <ul className="contact-list" id="style-2">
+                {filteredContacts.map((contact, index) => {
+                    const isSelected = selectedContacts.some((item) => item._id === contact._id);
+                    const isFocused = focusedContactId === contact._id;
+
+                    return (
                     <li
-                        key={index}
-                        onClick={() => handleContactClick(contact)}
-                        className={selectedContact === contact ? 'active' : ''}
+                        key={contact._id || index}
+                        onClick={() => handleContactClick(contact._id)}
+                        className={`${isSelected ? 'active' : ''} ${isFocused ? 'focused-row' : ''}`.trim()}
                     >
                         <div className="contact-info">
-                            <div className="contact-name">{contact['Display Name']}</div>
+                            <Checkbox
+                                checked={isSelected}
+                                onClick={(e) => e.stopPropagation()}
+                                onChange={() => handleContactClick(contact._id)}
+                                className="contact-checkbox"
+                                size="small"
+                            />
+                            <button
+                                type="button"
+                                className={`contact-name-btn ${focusedContactId === contact._id ? 'focused' : ''}`}
+                                onClick={(event) => {
+                                    event.stopPropagation();
+                                    handleFocusContact(contact._id);
+                                }}
+                            >
+                                {contact['Display Name']}
+                            </button>
                             <div className="contact-avatar">
                                 <img
                                     src={getGravatarUrl(contact['E-mail Address'])}
@@ -46,7 +78,7 @@ const Sidebar = ({ searchQuery, handleSearchChange, filteredContacts, handleCont
                             </div>
                         </div>
                     </li>
-                ))}
+                )})}
             </ul>
         </>
     );

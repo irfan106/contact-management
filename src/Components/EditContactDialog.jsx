@@ -5,6 +5,7 @@ import DialogContent from '@mui/material/DialogContent';
 import DialogActions from '@mui/material/DialogActions';
 import Button from '@mui/material/Button';
 import TextField from '@mui/material/TextField';
+import Typography from '@mui/material/Typography';
 import '.././App.css';
 
 const EditContactDialog = ({ open, handleClose, contact, handleSave }) => {
@@ -24,57 +25,70 @@ const EditContactDialog = ({ open, handleClose, contact, handleSave }) => {
   };
 
   return (
-    <Dialog open={open} onClose={handleClose} maxWidth="md">
+    <Dialog
+      open={open}
+      onClose={handleClose}
+      maxWidth="sm"
+      fullWidth
+      scroll="body"
+      PaperProps={{ className: 'edit-dialog-paper' }}
+    >
       <DialogTitle className="dialog-title">Edit Contact</DialogTitle>
       <DialogContent className="dialog-content">
-        <form style={{ margin: '8px 0', width: '500px' }}>
-          <TextField
-            fullWidth
-            label="Display Name"
-            variant="outlined"
-            value={editedContact['Display Name']}
-            onChange={(e) => handleFieldChange(e, 'Display Name')}
-            className="dark-text-field"
-            InputProps={{ style: { color: 'white' } }}
-            style={{ margin: '8px 0' }}
-          />
-          <TextField
-            fullWidth
-            label="E-mail Address"
-            variant="outlined"
-            value={editedContact['E-mail Address']}
-            onChange={(e) => handleFieldChange(e, 'E-mail Address')}
-            className="dark-text-field"
-            style={{ margin: '8px 0' }}
-            InputProps={{ style: { color: 'white' } }}
-          />
-          <TextField
-            fullWidth
-            label="Home Phone"
-            variant="outlined"
-            value={editedContact['Home Phone']}
-            onChange={(e) => handleFieldChange(e, 'Home Phone')}
-            className="dark-text-field"
-            style={{ margin: '8px 0' }}
-            InputProps={{ style: { color: 'white' } }}
-          />
-          <TextField
-            fullWidth
-            label="Notes"
-            variant="outlined"
-            value={editedContact['Notes']}
-            onChange={(e) => handleFieldChange(e, 'Notes')}
-            className="dark-text-field"
-            style={{ margin: '8px 0' }}
-            InputProps={{ style: { color: 'white' } }}
-          />
+        <form className="dialog-form">
+          <div className="dialog-field-group">
+            <Typography className="dialog-field-label">Display Name</Typography>
+            <TextField
+              fullWidth
+              variant="outlined"
+              value={editedContact['Display Name']}
+              onChange={(e) => handleFieldChange(e, 'Display Name')}
+              className="dialog-field"
+              InputProps={{ style: { color: 'white' } }}
+            />
+          </div>
+          <div className="dialog-field-group">
+            <Typography className="dialog-field-label">E-mail Address</Typography>
+            <TextField
+              fullWidth
+              variant="outlined"
+              value={editedContact['E-mail Address']}
+              onChange={(e) => handleFieldChange(e, 'E-mail Address')}
+              className="dialog-field"
+              InputProps={{ style: { color: 'white' } }}
+            />
+          </div>
+          <div className="dialog-field-group">
+            <Typography className="dialog-field-label">Home Phone</Typography>
+            <TextField
+              fullWidth
+              variant="outlined"
+              value={editedContact['Home Phone']}
+              onChange={(e) => handleFieldChange(e, 'Home Phone')}
+              className="dialog-field"
+              InputProps={{ style: { color: 'white' } }}
+            />
+          </div>
+          <div className="dialog-field-group">
+            <Typography className="dialog-field-label">Notes</Typography>
+            <TextField
+              fullWidth
+              multiline
+              minRows={2}
+              variant="outlined"
+              value={editedContact['Notes']}
+              onChange={(e) => handleFieldChange(e, 'Notes')}
+              className="dialog-field"
+              InputProps={{ style: { color: 'white' } }}
+            />
+          </div>
         </form>
       </DialogContent>
       <DialogActions className="dialog-actions">
-        <Button onClick={handleClose} color="error" sx={{ border: '1px solid red' }}>
+        <Button onClick={handleClose} className="dialog-btn dialog-btn-cancel">
           Cancel
         </Button>
-        <Button onClick={handleSaveChanges} color="primary" sx={{ border: '1px solid blue' }}>
+        <Button onClick={handleSaveChanges} className="dialog-btn dialog-btn-save">
           Save
         </Button>
       </DialogActions>
