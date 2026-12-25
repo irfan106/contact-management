@@ -5,6 +5,7 @@ import {
   initialsOf,
   labelsOf,
   letterOf,
+  mailHref,
   matchesQuery,
   sortContacts,
   toCsv,
@@ -91,4 +92,30 @@ test('the QR card leaves out private notes and labels', () => {
   const card = toQrCard(withLabel(kim, 'Work'));
   expect(card).toContain('FN:Kim Harper');
   expect(card).not.toMatch(/NOTE|CATEGORIES/);
+});
+
+test('exported text cannot run as a spreadsheet formula, and phone numbers stay plain', () => {
+  const csv = toCsv([
+    {
+      'Display Name': '=HYPERLINK("http://x")',
+      Notes: '@SUM(A1)',
+      'Mobile Phone': '+91 98200 00000',
+    },
+  ]);
+  expect(csv).toContain(`"'=HYPERLINK(""http://x"")"`);
+  expect(csv).toContain("'@SUM(A1)");
+  expect(csv).toContain(',+91 98200 00000,');
+});
+
+test('a line break of any kind cannot add a line to a contact card', () => {
+  const card = toVcard({ 'Display Name': 'Kim\rTEL:1\nTEL:2\r\nTEL:3' });
+  expect(card).toContain('FN:Kim\\nTEL:1\\nTEL:2\\nTEL:3\r\n');
+  expect(card.split(/[\r\n]+/).filter((line) => line.startsWith('TEL'))).toEqual([]);
+});
+
+test('an email address cannot add fields to the message', () => {
+  expect(mailHref('kim@example.com')).toBe('mailto:kim@example.com');
+  expect(mailHref('a@b.com?bcc=c@d.com&body=hi')).toBe(
+    'mailto:a@b.com%3Fbcc%3Dc@d.com%26body%3Dhi'
+  );
 });

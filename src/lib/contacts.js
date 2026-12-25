@@ -145,7 +145,15 @@ export const groupByLetter = (contacts) => {
   return Array.from(groups, ([letter, items]) => ({ letter, contacts: items }));
 };
 
-const csvCell = (value) => (/[",\r\n]/.test(value) ? `"${value.replace(/"/g, '""')}"` : value);
+// A spreadsheet runs a cell that starts with one of these as a formula, so such
+// text gets a leading apostrophe. Plain phone numbers like +91 98… are left alone.
+const FORMULA_START = /^[=+\-@\t\r]/;
+const PLAIN_PHONE = /^\+?[\d\s().-]+$/;
+
+const csvCell = (value) => {
+  const safe = FORMULA_START.test(value) && !PLAIN_PHONE.test(value) ? `'${value}` : value;
+  return /[",\r\n]/.test(safe) ? `"${safe.replace(/"/g, '""')}"` : safe;
+};
 
 export const toCsv = (contacts) =>
   [EXPORT_FIELDS, ...contacts.map((contact) => EXPORT_FIELDS.map((field) => contact[field] || ''))]
@@ -153,7 +161,7 @@ export const toCsv = (contacts) =>
     .join('\r\n');
 
 const vcardText = (value = '') =>
-  value.replace(/\\/g, '\\\\').replace(/\r?\n/g, '\\n').replace(/([,;])/g, '\\$1');
+  value.replace(/\\/g, '\\\\').replace(/\r\n|\r|\n/g, '\\n').replace(/([,;])/g, '\\$1');
 
 const vcardLabels = (contact) => labelsOf(contact).map(vcardText).join(',');
 
@@ -180,6 +188,10 @@ export const toVcard = (contact) => {
 
 // Notes and labels are private to this book, and a short card scans more easily.
 export const toQrCard = (contact) => toVcard({ ...contact, Notes: '', Categories: '' });
+
+// Encoded so an address can't add its own subject, body or recipients.
+export const mailHref = (email) =>
+  `mailto:${encodeURIComponent(email.trim()).replace(/%40/g, '@')}`;
 
 export const toPlainText = (contact) =>
   [

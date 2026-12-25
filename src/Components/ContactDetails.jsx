@@ -22,6 +22,7 @@ import {
   birthdayText,
   fullNameOf,
   labelsOf,
+  mailHref,
   nameOf,
   primaryEmail,
   primaryPhone,
@@ -150,7 +151,7 @@ const ContactDetails = ({
 
         <div className="details-actions">
           {email && (
-            <Button variant="contained" startIcon={<MailIcon />} href={`mailto:${email}`}>
+            <Button variant="contained" startIcon={<MailIcon />} href={mailHref(email)}>
               Email
             </Button>
           )}
@@ -176,7 +177,7 @@ const ContactDetails = ({
             <Detail key={field.key} label={field.label}>
               <LinkedValue
                 value={contact[field.key]}
-                href={`mailto:${contact[field.key]}`}
+                href={mailHref(contact[field.key])}
                 onCopy={onCopy}
               />
             </Detail>

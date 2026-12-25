@@ -31,8 +31,12 @@ EXPORT_FIELDS.forEach((field) => {
 });
 
 export const parseCsv = (source) => {
-  const text = source.replace(/^\uFEFF/, '');
-  const firstLine = text.split(/\r?\n/, 1)[0];
+  const text = source
+    .replace(/^\uFEFF/, '')
+    .replace(/\r\n?/g, '\n')
+    // eslint-disable-next-line no-control-regex
+    .replace(/[\u0000-\u0008\u000B-\u001F\u007F]/g, '');
+  const firstLine = text.split('\n', 1)[0];
   const delimiter = !firstLine.includes(',') && firstLine.includes(';') ? ';' : ',';
 
   const rows = [];
@@ -60,7 +64,7 @@ export const parseCsv = (source) => {
     } else if (char === '"' && cell === '') quoted = true;
     else if (char === delimiter) endCell();
     else if (char === '\n') endRow();
-    else if (char !== '\r') cell += char;
+    else cell += char;
   }
   endRow();
   return rows;
@@ -85,7 +89,8 @@ export const readContacts = (source, existing) => {
   rows.forEach((row) => {
     const contact = {};
     fields.forEach((field, index) => {
-      const value = (row[index] || '').trim();
+      // Our own export puts an apostrophe before text that looks like a formula.
+      const value = (row[index] || '').trim().replace(/^'(?=[=+\-@])/, '');
       if (field && value && !contact[field]) contact[field] = value;
     });
     contact['Display Name'] =

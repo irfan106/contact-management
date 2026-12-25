@@ -6,7 +6,10 @@ test('parses quotes, commas, line breaks and a byte order mark', () => {
     ['Name', 'Notes'],
     ['Ortiz, Elan', 'said "hi"\nthen left'],
   ]);
-  expect(parseCsv('Name;Phone\nKim;123')).toEqual([['Name', 'Phone'], ['Kim', '123']]);
+  expect(parseCsv('Name;Phone\nKim;123')).toEqual([
+    ['Name', 'Phone'],
+    ['Kim', '123'],
+  ]);
 });
 
 test('reads Google Contacts columns and builds a missing name', () => {
@@ -35,9 +38,18 @@ test('an exported file imports back unchanged, and skips people already there', 
     Notes: 'Line one\nLine "two", end',
   };
   expect(readContacts(toCsv([contact]), []).added).toEqual([contact]);
-  expect(readContacts(toCsv([contact, contact]), [contact])).toMatchObject({ added: [], skipped: 2 });
+  expect(readContacts(toCsv([contact, contact]), [contact])).toMatchObject({
+    added: [],
+    skipped: 2,
+  });
 });
 
 test('rejects a file with no contact columns', () => {
   expect(readContacts('sku,price\n1,2', []).recognised).toBe(false);
+});
+
+test('formula-like text survives an export and import, and control characters are dropped', () => {
+  const contact = { 'Display Name': '=Kim', Notes: '-later' };
+  expect(readContacts(toCsv([contact]), []).added).toEqual([contact]);
+  expect(parseCsv('Name\rKi\u0000m\r')).toEqual([['Name'], ['Kim']]);
 });
