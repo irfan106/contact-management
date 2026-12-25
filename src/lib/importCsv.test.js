@@ -49,7 +49,7 @@ test('rejects a file with no contact columns', () => {
 });
 
 test('formula-like text survives an export and import, and control characters are dropped', () => {
-  const contact = { 'Display Name': '=Kim', Notes: '-later' };
+  const contact = { 'Display Name': '=Kim', Notes: '-later;=x\n- milk; "@home"' };
   expect(readContacts(toCsv([contact]), []).added).toEqual([contact]);
   expect(parseCsv('Name\rKi\u0000m\r')).toEqual([['Name'], ['Kim']]);
 });

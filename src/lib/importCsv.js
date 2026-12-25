@@ -1,4 +1,10 @@
-import { EXPORT_FIELDS, fullNameOf, primaryEmail, primaryPhone } from './contacts';
+import {
+  EXPORT_FIELDS,
+  fullNameOf,
+  primaryEmail,
+  primaryPhone,
+  unescapeFormulas,
+} from './contacts';
 
 // Headers used by other contact apps, mapped to ours.
 const ALIASES = {
@@ -89,8 +95,7 @@ export const readContacts = (source, existing) => {
   rows.forEach((row) => {
     const contact = {};
     fields.forEach((field, index) => {
-      // Our own export puts an apostrophe before text that looks like a formula.
-      const value = (row[index] || '').trim().replace(/^'(?=[=+\-@])/, '');
+      const value = unescapeFormulas((row[index] || '').trim());
       if (field && value && !contact[field]) contact[field] = value;
     });
     contact['Display Name'] =

@@ -107,6 +107,12 @@ test('exported text cannot run as a spreadsheet formula, and phone numbers stay 
   expect(csv).toContain(',+91 98200 00000,');
 });
 
+test('exported text stays safe when a spreadsheet splits cells on semicolons', () => {
+  const csv = toCsv([{ 'Display Name': 'Kim;=1+1', Notes: 'a\n=2+2; "@SUM(A1)' }]);
+  const cells = csv.split(/[;\t\r\n]/).map((cell) => cell.replace(/^[ "]+/, ''));
+  expect(cells.filter((cell) => /^[=+\-@]/.test(cell))).toEqual([]);
+});
+
 test('a line break of any kind cannot add a line to a contact card', () => {
   const card = toVcard({ 'Display Name': 'Kim\rTEL:1\nTEL:2\r\nTEL:3' });
   expect(card).toContain('FN:Kim\\nTEL:1\\nTEL:2\\nTEL:3\r\n');

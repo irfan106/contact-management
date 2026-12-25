@@ -145,15 +145,21 @@ export const groupByLetter = (contacts) => {
   return Array.from(groups, ([letter, items]) => ({ letter, contacts: items }));
 };
 
-// A spreadsheet runs a cell that starts with one of these as a formula, so such
-// text gets a leading apostrophe. Plain phone numbers like +91 98… are left alone.
-const FORMULA_START = /^[=+\-@\t\r]/;
+// A spreadsheet runs a cell that starts with = + - or @ as a formula, so such text
+// gets a leading apostrophe. Some regions split cells on semicolons or tabs, so the
+// text after those and after line breaks is covered too. Plain phone numbers like
+// +91 98… are left alone.
+const FORMULA_START = /(^|[;\t\r\n])([ "]*)(?=[=+\-@])/g;
+const ESCAPED_FORMULA = /(^|[;\t\r\n])([ "]*)'(?=[=+\-@])/g;
 const PLAIN_PHONE = /^\+?[\d\s().-]+$/;
 
 const csvCell = (value) => {
-  const safe = FORMULA_START.test(value) && !PLAIN_PHONE.test(value) ? `'${value}` : value;
+  const safe = PLAIN_PHONE.test(value) ? value : value.replace(FORMULA_START, "$1$2'");
   return /[",\r\n]/.test(safe) ? `"${safe.replace(/"/g, '""')}"` : safe;
 };
+
+// Undoes the apostrophes when a file is imported again.
+export const unescapeFormulas = (value) => value.replace(ESCAPED_FORMULA, '$1$2');
 
 export const toCsv = (contacts) =>
   [EXPORT_FIELDS, ...contacts.map((contact) => EXPORT_FIELDS.map((field) => contact[field] || ''))]
