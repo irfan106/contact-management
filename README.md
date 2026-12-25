@@ -2,7 +2,7 @@
 
 Emergency numbers and helplines by country, next to your own contacts, in the browser.
 
-Live site: https://irfan-intouch-assignment.netlify.app/
+Live site: https://irfan-contact-management.netlify.app/
 
 ## Features
 
