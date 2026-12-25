@@ -1,0 +1,526 @@
+{
+  "AE": [
+    {"topic":"people","name":"Children and young people","number":"800700","hint":"Sharjah"},
+    {"topic":"services","name":"Electricity failure","number":"991"}
+  ],
+  "AL": [
+    {"topic":"people","name":"Children and young people","number":"116111"},
+    {"topic":"travel","name":"Traffic police","number":"126"}
+  ],
+  "AM": [
+    {"topic":"people","name":"Children and young people","number":"0800 61 111"},
+    {"topic":"travel","name":"Traffic police","number":"177"},
+    {"topic":"services","name":"Gas emergency","number":"104"}
+  ],
+  "AR": [
+    {"topic":"people","name":"Children and young people","number":"102"},
+    {"topic":"travel","name":"Coast guard","number":"106"}
+  ],
+  "AT": [
+    {"topic":"health","name":"Suicide and crisis support","number":"142"},
+    {"topic":"health","name":"On-call doctors","number":"141"},
+    {"topic":"people","name":"Children and young people","number":"147"},
+    {"topic":"travel","name":"Mountain rescue","number":"140"},
+    {"topic":"services","name":"Gas emergency","number":"128"}
+  ],
+  "AU": [
+    {"topic":"health","name":"Someone to talk to","number":"13 11 14","hint":"Lifeline","source":"https://www.lifeline.org.au/"},
+    {"topic":"health","name":"Medical advice","number":"1800 022 222","hint":"healthdirect","source":"https://www.healthdirect.gov.au/contact-us"},
+    {"topic":"people","name":"Sexual, domestic and family violence","number":"1800 737 732","hint":"1800RESPECT","source":"https://www.1800respect.org.au/"},
+    {"topic":"people","name":"Children and young people","number":"1800 55 1800","hint":"Kids Helpline","source":"https://kidshelpline.com.au/"},
+    {"topic":"services","name":"Flood and storm help","number":"132 500","hint":"State Emergency Service","source":"https://www.ses.nsw.gov.au/"}
+  ],
+  "AW": [
+    {"topic":"people","name":"Children and young people","number":"131"}
+  ],
+  "AZ": [
+    {"topic":"people","name":"Children and young people","number":"116111","hint":"Azerbaijan Child Helpline"},
+    {"topic":"services","name":"Gas emergency","number":"104"},
+    {"topic":"services","name":"Electricity emergency","number":"199"}
+  ],
+  "BA": [
+    {"topic":"health","name":"Suicide and crisis support","number":"080 05 03 05"},
+    {"topic":"services","name":"Civil protection","number":"121"}
+  ],
+  "BD": [
+    {"topic":"people","name":"Children and young people","number":"13219"}
+  ],
+  "BE": [
+    {"topic":"health","name":"Suicide and crisis support","number":"107"},
+    {"topic":"people","name":"Children and young people","number":"102","hint":"Jongerenlijn AWEL"}
+  ],
+  "BF": [
+    {"topic":"people","name":"Children and young people","number":"116"}
+  ],
+  "BG": [
+    {"topic":"people","name":"Children and young people","number":"116 111"}
+  ],
+  "BH": [
+    {"topic":"people","name":"Children and young people","number":"998"},
+    {"topic":"travel","name":"Traffic police","number":"199"},
+    {"topic":"travel","name":"Coast guard","number":"994"}
+  ],
+  "BI": [
+    {"topic":"people","name":"Children and young people","number":"116","hint":"Yaga Ndakumva"}
+  ],
+  "BJ": [
+    {"topic":"people","name":"Children and young people","number":"138","hint":"Ligne d’Assistance aux Enfants"}
+  ],
+  "BN": [
+    {"topic":"people","name":"Children and young people","number":"121"},
+    {"topic":"travel","name":"Search and rescue","number":"998"}
+  ],
+  "BO": [
+    {"topic":"people","name":"Children and young people","number":"156"}
+  ],
+  "BR": [
+    {"topic":"health","name":"Suicide and crisis support","number":"188"},
+    {"topic":"travel","name":"Federal highway police","number":"191"},
+    {"topic":"travel","name":"State highway police","number":"198"},
+    {"topic":"services","name":"Civil police","number":"197"}
+  ],
+  "BW": [
+    {"topic":"people","name":"Children and young people","number":"3900900","hint":"Childline Botswana"}
+  ],
+  "BY": [
+    {"topic":"services","name":"Gas emergency","number":"104"}
+  ],
+  "CA": [
+    {"topic":"health","name":"Suicide crisis","number":"988","source":"https://988.ca/"},
+    {"topic":"health","name":"Poison centre","number":"1-844-764-7669","source":"https://infopoison.ca/"},
+    {"topic":"people","name":"Human trafficking","number":"1-833-900-1010","source":"https://www.canadianhumantraffickinghotline.ca/"},
+    {"topic":"people","name":"Children and young people","number":"1 800 668 6868","hint":"Kids Help Phone"}
+  ],
+  "CH": [
+    {"topic":"health","name":"Suicide and crisis support","number":"143"},
+    {"topic":"health","name":"Poison control","number":"145"},
+    {"topic":"travel","name":"Air rescue (Rega)","number":"1414"}
+  ],
+  "CI": [
+    {"topic":"people","name":"Children and young people","number":"116"}
+  ],
+  "CL": [
+    {"topic":"people","name":"Children and young people","number":"800-200-818"}
+  ],
+  "CM": [
+    {"topic":"people","name":"Children and young people","number":"116","hint":"Lignes Vertes Cameroun"}
+  ],
+  "CN": [
+    {"topic":"travel","name":"Traffic accidents","number":"122"}
+  ],
+  "CO": [
+    {"topic":"people","name":"Children and young people","number":"141"}
+  ],
+  "CR": [
+    {"topic":"people","name":"Children and young people","number":"1147"}
+  ],
+  "CV": [
+    {"topic":"people","name":"Children and young people","number":"800 10 20","hint":"Linha Disque Denúncia"}
+  ],
+  "CY": [
+    {"topic":"health","name":"Suicide and crisis support","number":"8000 7773"},
+    {"topic":"people","name":"Children and young people","number":"116111"}
+  ],
+  "CZ": [
+    {"topic":"people","name":"Children and young people","number":"116111","hint":"Linka Bezpečí"},
+    {"topic":"services","name":"Municipal police","number":"156"}
+  ],
+  "DE": [
+    {"topic":"health","name":"Suicide and crisis support","number":"0800 111 0111"},
+    {"topic":"people","name":"Children and young people","number":"116 111","hint":"Kinder- und Jugendtelefon"}
+  ],
+  "DK": [
+    {"topic":"health","name":"Suicide and crisis support","number":"70 201 201"},
+    {"topic":"people","name":"Children and young people","number":"116111","hint":"BørneTelefonen"},
+    {"topic":"services","name":"Police, not an emergency","number":"114"}
+  ],
+  "DO": [
+    {"topic":"people","name":"Children and young people","number":"809-636-3507","hint":"Línea Familiar CONTIGO"}
+  ],
+  "DZ": [
+    {"topic":"people","name":"Children and young people","number":"3033"},
+    {"topic":"services","name":"Gendarmerie","number":"1055"}
+  ],
+  "EE": [
+    {"topic":"people","name":"Children and young people","number":"116111","hint":"Lasteabi"}
+  ],
+  "EG": [
+    {"topic":"health","name":"Suicide and crisis support","number":"16328"},
+    {"topic":"people","name":"Children and young people","number":"16000","hint":"Child Helpline Egypt"}
+  ],
+  "ES": [
+    {"topic":"health","name":"Suicide and crisis support","number":"024"},
+    {"topic":"people","name":"Children and young people","number":"116111"}
+  ],
+  "ET": [
+    {"topic":"people","name":"Children and young people","number":"919","hint":"ECFA Child Helpline"}
+  ],
+  "FI": [
+    {"topic":"people","name":"Children and young people","number":"116111"}
+  ],
+  "FJ": [
+    {"topic":"people","name":"Children and young people","number":"1325","hint":"Child Helpline Fiji"},
+    {"topic":"services","name":"Crime Stoppers","number":"919"}
+  ],
+  "FO": [
+    {"topic":"people","name":"Children and young people","number":"+298116111"},
+    {"topic":"services","name":"Police, not an emergency","number":"114"}
+  ],
+  "FR": [
+    {"topic":"health","name":"Suicide and crisis support","number":"3114"},
+    {"topic":"people","name":"Children and young people","number":"119"},
+    {"topic":"people","name":"Missing children","number":"116 000"},
+    {"topic":"travel","name":"Rescue at sea","number":"196"},
+    {"topic":"services","name":"Text line for deaf people","number":"114"}
+  ],
+  "GB": [
+    {"topic":"health","name":"Medical help, not an emergency","number":"111","hint":"NHS, England, Scotland and Wales","source":"https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/"},
+    {"topic":"health","name":"Someone to talk to","number":"116 123","hint":"Samaritans","source":"https://www.samaritans.org/how-we-can-help/contact-samaritan/"},
+    {"topic":"people","name":"Children and young people","number":"0800 1111","hint":"Childline","source":"https://www.childline.org.uk/get-support/contacting-childline/"},
+    {"topic":"services","name":"Police, not an emergency","number":"101","source":"https://www.gov.uk/contact-police"},
+    {"topic":"services","name":"Power cut","number":"105","hint":"England, Scotland and Wales","source":"https://www.powercut105.com/"},
+    {"topic":"services","name":"Gas leak","number":"0800 111 999","hint":"England, Scotland and Wales","source":"https://www.cadentgas.com/emergencies/smell-gas"}
+  ],
+  "GD": [
+    {"topic":"people","name":"Children and young people","number":"473-800-4444"}
+  ],
+  "GH": [
+    {"topic":"health","name":"Suicide and crisis support","number":"024 447 1279"},
+    {"topic":"people","name":"Children and young people","number":"267","hint":"GISF Child Helpline"}
+  ],
+  "GI": [
+    {"topic":"people","name":"Children and young people","number":"8008","hint":"Childline Gibraltar"}
+  ],
+  "GN": [
+    {"topic":"people","name":"Children and young people","number":"116"}
+  ],
+  "GQ": [
+    {"topic":"travel","name":"Traffic police","number":"116"}
+  ],
+  "GR": [
+    {"topic":"health","name":"Suicide and crisis support","number":"1018"},
+    {"topic":"people","name":"Children and young people","number":"1056","hint":"The Smile of the Child"},
+    {"topic":"travel","name":"Coast guard","number":"108"}
+  ],
+  "HK": [
+    {"topic":"people","name":"Children and young people","number":"2755 1122","hint":"Parent-Child Support Line"}
+  ],
+  "HR": [
+    {"topic":"people","name":"Children and young people","number":"116111","hint":"Hrabritelefon"},
+    {"topic":"travel","name":"Search and rescue at sea","number":"195"},
+    {"topic":"travel","name":"Roadside help","number":"1987"}
+  ],
+  "HU": [
+    {"topic":"health","name":"Suicide and crisis support","number":"116123"},
+    {"topic":"people","name":"Children and young people","number":"116111","hint":"Lelkisegély-vonal"}
+  ],
+  "ID": [
+    {"topic":"people","name":"Children and young people","number":"1500771"}
+  ],
+  "IE": [
+    {"topic":"health","name":"Someone to talk to","number":"116 123","hint":"Samaritans","source":"https://www.samaritans.org/ireland/how-we-can-help/contact-samaritan/"},
+    {"topic":"health","name":"Poisons line","number":"01 809 2166","source":"https://www.poisons.ie/"},
+    {"topic":"people","name":"Domestic violence","number":"1800 341 900","hint":"Women’s Aid","source":"https://www.womensaid.ie/"},
+    {"topic":"people","name":"Children and young people","number":"1800 66 66 66","hint":"Childline","source":"https://www.childline.ie/"}
+  ],
+  "IL": [
+    {"topic":"health","name":"Suicide and crisis support","number":"1201"},
+    {"topic":"people","name":"Child abuse online","number":"105"},
+    {"topic":"services","name":"Home Front Command","number":"104"}
+  ],
+  "IN": [
+    {"topic":"health","name":"Ambulance","number":"108","hint":"Free in most states","source":"https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189"},
+    {"topic":"health","name":"Ambulance for mothers and babies","number":"102","hint":"Free in most states","source":"https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189"},
+    {"topic":"health","name":"Mental health support","number":"14416","hint":"Tele-MANAS","source":"https://depwd.gov.in/en/others-helplines/"},
+    {"topic":"health","name":"Drug and alcohol addiction","number":"14446","source":"https://www.dosje.gov.in/organisation/national-institute-of-social-defence/"},
+    {"topic":"people","name":"Women in distress","number":"181","source":"https://www.ncw.gov.in/other-useful-helplines/"},
+    {"topic":"people","name":"National Commission for Women","number":"14490","source":"https://www.ncw.gov.in/other-useful-helplines/"},
+    {"topic":"people","name":"Child in danger or need","number":"1098","hint":"Childline","source":"https://www.ncw.gov.in/other-useful-helplines/"},
+    {"topic":"people","name":"Senior citizens","number":"14567","hint":"Elderline, 8 am to 8 pm","source":"https://www.dosje.gov.in/schemes-and-services/elderline/"},
+    {"topic":"travel","name":"Trains and stations","number":"139","hint":"Security, medical help and enquiries","source":"https://www.pib.gov.in/PressReleasePage.aspx?PRID=1598296"},
+    {"topic":"travel","name":"National highways","number":"1033","hint":"Accidents and breakdowns","source":"https://ihmcl.co.in/24x7-national-highways-helpline-1033/"},
+    {"topic":"travel","name":"Tourists","number":"1363","hint":"12 languages","source":"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223765"},
+    {"topic":"services","name":"Online fraud and cyber crime","number":"1930","hint":"Call at once if money was taken","source":"https://www.ncw.gov.in/other-useful-helplines/"},
+    {"topic":"services","name":"LPG gas leak","number":"1906","source":"https://iocl.com/help"},
+    {"topic":"services","name":"Disaster control room","number":"011 1078","hint":"National Disaster Management Authority","source":"https://ndmindia.mha.gov.in/ndmi/contact-us"},
+    {"topic":"services","name":"Consumer complaints","number":"1915","source":"https://consumerhelpline.gov.in/"},
+    {"topic":"services","name":"Free legal aid","number":"15100","hint":"National Legal Services Authority","source":"https://nalsa.gov.in/"},
+    {"topic":"services","name":"Farmers","number":"1800 180 1551","hint":"Kisan Call Centre","source":"https://agriwelfare.gov.in/"}
+  ],
+  "IQ": [
+    {"topic":"people","name":"Children and young people","number":"116","hint":"Kurdistan Region"}
+  ],
+  "IR": [
+    {"topic":"health","name":"Suicide and crisis support","number":"1480"}
+  ],
+  "IS": [
+    {"topic":"people","name":"Children and young people","number":"1717"}
+  ],
+  "IT": [
+    {"topic":"people","name":"Children and young people","number":"19696","hint":"Telefono Azzurro"},
+    {"topic":"people","name":"Child abuse","number":"114"}
+  ],
+  "JO": [
+    {"topic":"people","name":"Children and young people","number":"110"}
+  ],
+  "JP": [
+    {"topic":"people","name":"Children and young people","number":"0120-99-7777","hint":"Childline Japan"},
+    {"topic":"travel","name":"Coast guard","number":"118"}
+  ],
+  "KE": [
+    {"topic":"health","name":"Suicide and crisis support","number":"0722 178 177"},
+    {"topic":"people","name":"Children and young people","number":"116","hint":"Childline Kenya"}
+  ],
+  "KG": [
+    {"topic":"people","name":"Children and young people","number":"111","hint":"The Centre Helpline for Children"}
+  ],
+  "KH": [
+    {"topic":"people","name":"Children and young people","number":"1280","hint":"Child Helpline Cambodia"}
+  ],
+  "KW": [
+    {"topic":"people","name":"Children and young people","number":"147"}
+  ],
+  "KZ": [
+    {"topic":"people","name":"Children and young people","number":"150"}
+  ],
+  "LB": [
+    {"topic":"health","name":"Suicide and crisis support","number":"1564"},
+    {"topic":"people","name":"Children and young people","number":"78965304","hint":"Naba’a"},
+    {"topic":"services","name":"Civil defence","number":"125"}
+  ],
+  "LK": [
+    {"topic":"people","name":"Children and young people","number":"1929"}
+  ],
+  "LR": [
+    {"topic":"health","name":"Suicide and crisis support","number":"6534308"},
+    {"topic":"people","name":"Children and young people","number":"+231886521443","hint":"My Voice, My Safety"}
+  ],
+  "LS": [
+    {"topic":"people","name":"Children and young people","number":"116","hint":"Child Helpline Lesotho"}
+  ],
+  "LT": [
+    {"topic":"people","name":"Children and young people","number":"116111"}
+  ],
+  "LU": [
+    {"topic":"health","name":"Suicide and crisis support","number":"45-45-45"},
+    {"topic":"people","name":"Children and young people","number":"116111","hint":"Kanner Jugendtelefon (KJT)"}
+  ],
+  "LV": [
+    {"topic":"health","name":"Suicide and crisis support","number":"116123"},
+    {"topic":"people","name":"Children and young people","number":"116 111"},
+    {"topic":"services","name":"Gas emergency","number":"114"}
+  ],
+  "MA": [
+    {"topic":"people","name":"Children and young people","number":"+212 6 24 40 58 89","hint":"Espace Maroc Cyberconfiance (EMC)"},
+    {"topic":"services","name":"Royal Gendarmerie","number":"177"}
+  ],
+  "MD": [
+    {"topic":"people","name":"Children and young people","number":"116 111"}
+  ],
+  "ME": [
+    {"topic":"people","name":"Children and young people","number":"116111"},
+    {"topic":"travel","name":"Emergency at sea","number":"129"}
+  ],
+  "MG": [
+    {"topic":"people","name":"Children and young people","number":"147"}
+  ],
+  "MK": [
+    {"topic":"people","name":"Children and young people","number":"+38970390632","hint":"Alo Bushavko"}
+  ],
+  "MN": [
+    {"topic":"people","name":"Children and young people","number":"108"}
+  ],
+  "MR": [
+    {"topic":"people","name":"Children and young people","number":"80001010"}
+  ],
+  "MT": [
+    {"topic":"health","name":"Suicide and crisis support","number":"179"},
+    {"topic":"people","name":"Children and young people","number":"116 111"}
+  ],
+  "MU": [
+    {"topic":"health","name":"Suicide and crisis support","number":"800 93 93"},
+    {"topic":"people","name":"Children and young people","number":"214 2451","hint":"Child Helpline Mauritius"}
+  ],
+  "MV": [
+    {"topic":"people","name":"Children and young people","number":"1412"},
+    {"topic":"travel","name":"Coastguard","number":"191"},
+    {"topic":"services","name":"Natural disasters","number":"115"}
+  ],
+  "MW": [
+    {"topic":"people","name":"Children and young people","number":"116"}
+  ],
+  "MZ": [
+    {"topic":"people","name":"Children and young people","number":"116"}
+  ],
+  "NA": [
+    {"topic":"people","name":"Children and young people","number":"116","hint":"LifeLine/ChildLine Namibia"}
+  ],
+  "NG": [
+    {"topic":"people","name":"Children and young people","number":"0800 800 8001","hint":"Cece Yara Child Helpline"}
+  ],
+  "NI": [
+    {"topic":"people","name":"Children and young people","number":"133"}
+  ],
+  "NL": [
+    {"topic":"health","name":"Suicide and crisis support","number":"113"},
+    {"topic":"people","name":"Children and young people","number":"0800 0432","hint":"De Kindertelefoon"}
+  ],
+  "NO": [
+    {"topic":"people","name":"Children and young people","number":"116111","hint":"Alarmtelefonen for barn og unge"}
+  ],
+  "NP": [
+    {"topic":"people","name":"Children and young people","number":"1098"},
+    {"topic":"travel","name":"Traffic police","number":"103"}
+  ],
+  "NZ": [
+    {"topic":"health","name":"Someone to talk to","number":"1737","hint":"Call or text","source":"https://1737.org.nz/"},
+    {"topic":"health","name":"Poisons centre","number":"0800 764 766","source":"https://poisons.co.nz/"},
+    {"topic":"people","name":"Children and young people","number":"0800 942 8787"},
+    {"topic":"services","name":"Police, not an emergency","number":"105","source":"https://www.police.govt.nz/use-105"}
+  ],
+  "PE": [
+    {"topic":"services","name":"Civil defence","number":"115"}
+  ],
+  "PG": [
+    {"topic":"people","name":"Children and young people","number":"71508000"}
+  ],
+  "PH": [
+    {"topic":"people","name":"Children and young people","number":"163"}
+  ],
+  "PK": [
+    {"topic":"people","name":"Children and young people","number":"1098","hint":"Madadgaar National Helpline"},
+    {"topic":"travel","name":"Highway and motorway police","number":"130"}
+  ],
+  "PL": [
+    {"topic":"people","name":"Children and young people","number":"116111"},
+    {"topic":"travel","name":"Rescue on lakes and rivers","number":"984"},
+    {"topic":"travel","name":"Sea and mountain rescue","number":"985"},
+    {"topic":"services","name":"Municipal police","number":"986"},
+    {"topic":"services","name":"Electricity emergency","number":"991"},
+    {"topic":"services","name":"Gas emergency","number":"992"},
+    {"topic":"services","name":"Water emergency","number":"994"}
+  ],
+  "PS": [
+    {"topic":"people","name":"Children and young people","number":"164"}
+  ],
+  "PT": [
+    {"topic":"people","name":"Children and young people","number":"116111","hint":"SOS Criança e Jovem"},
+    {"topic":"services","name":"Forest fire","number":"117"}
+  ],
+  "PY": [
+    {"topic":"people","name":"Children and young people","number":"147"}
+  ],
+  "QA": [
+    {"topic":"people","name":"Children and young people","number":"919"}
+  ],
+  "RO": [
+    {"topic":"people","name":"Children and young people","number":"116111","hint":"Telefonul Copilului – Romania"}
+  ],
+  "RS": [
+    {"topic":"people","name":"Children and young people","number":"116111","hint":"NADEL - Nacionalna Dečija Linija"}
+  ],
+  "RU": [
+    {"topic":"services","name":"Gas emergency","number":"104"}
+  ],
+  "RW": [
+    {"topic":"travel","name":"Traffic police","number":"113"}
+  ],
+  "SA": [
+    {"topic":"people","name":"Children and young people","number":"116111"},
+    {"topic":"travel","name":"Traffic police","number":"993"}
+  ],
+  "SD": [
+    {"topic":"health","name":"Suicide and crisis support","number":"011 555 253"},
+    {"topic":"people","name":"Children and young people","number":"9696"}
+  ],
+  "SE": [
+    {"topic":"health","name":"Medical advice","number":"1177"},
+    {"topic":"people","name":"Children and young people","number":"116111","hint":"BRIS"},
+    {"topic":"services","name":"Police, not an emergency","number":"114 14"},
+    {"topic":"services","name":"Information during a crisis","number":"113 13"}
+  ],
+  "SG": [
+    {"topic":"health","name":"Suicide and crisis support","number":"1767"},
+    {"topic":"people","name":"Violence and abuse","number":"1800 777 0000","source":"https://www.msf.gov.sg/what-we-do/break-the-silence"},
+    {"topic":"people","name":"Children and young people","number":"1800 2744 788","hint":"Tinkle Friend Helpline"},
+    {"topic":"services","name":"Check a suspected scam","number":"1799","hint":"ScamShield","source":"https://www.scamshield.gov.sg/"}
+  ],
+  "SI": [
+    {"topic":"health","name":"Suicide and crisis support","number":"116 123"},
+    {"topic":"people","name":"Children and young people","number":"116 111","hint":"National Telephone Helpline - TOM"}
+  ],
+  "SK": [
+    {"topic":"people","name":"Children and young people","number":"116111","hint":"Linka Detskej Istoty"}
+  ],
+  "SN": [
+    {"topic":"people","name":"Children and young people","number":"116"}
+  ],
+  "SO": [
+    {"topic":"people","name":"Children and young people","number":"116","hint":"National Child Helpline"},
+    {"topic":"travel","name":"Traffic police","number":"777"}
+  ],
+  "SR": [
+    {"topic":"people","name":"Children and young people","number":"123","hint":"KJT Mi Lijn"}
+  ],
+  "SV": [
+    {"topic":"health","name":"Suicide and crisis support","number":"126"}
+  ],
+  "SZ": [
+    {"topic":"people","name":"Children and young people","number":"116"}
+  ],
+  "TG": [
+    {"topic":"people","name":"Children and young people","number":"1011"}
+  ],
+  "TH": [
+    {"topic":"people","name":"Children and young people","number":"1387"}
+  ],
+  "TJ": [
+    {"topic":"people","name":"Children and young people","number":"+99 2918401777","hint":"NEKI"},
+    {"topic":"services","name":"Gas emergency","number":"104"}
+  ],
+  "TM": [
+    {"topic":"services","name":"Gas emergency","number":"004"}
+  ],
+  "TN": [
+    {"topic":"services","name":"National guard","number":"193"}
+  ],
+  "TT": [
+    {"topic":"people","name":"Children and young people","number":"131","hint":"ChildLine Trinidad & Tobago"}
+  ],
+  "TZ": [
+    {"topic":"people","name":"Children and young people","number":"116","hint":"Tanzania National Child Helpline"}
+  ],
+  "UA": [
+    {"topic":"people","name":"Children and young people","number":"0 800 500 225"}
+  ],
+  "UG": [
+    {"topic":"health","name":"Suicide and crisis support","number":"0800 21 21 21"},
+    {"topic":"people","name":"Children and young people","number":"116"}
+  ],
+  "US": [
+    {"topic":"health","name":"Poison Help","number":"1-800-222-1222","source":"https://poisonhelp.hrsa.gov/"},
+    {"topic":"health","name":"Suicide and crisis","number":"988"},
+    {"topic":"people","name":"Domestic violence","number":"1-800-799-7233","hint":"National Domestic Violence Hotline","source":"https://www.thehotline.org/"},
+    {"topic":"people","name":"Human trafficking","number":"1-888-373-7888","source":"https://humantraffickinghotline.org/en"},
+    {"topic":"services","name":"Food, housing and local help","number":"211","source":"https://www.211.org/"}
+  ],
+  "UY": [
+    {"topic":"people","name":"Children and young people","number":"0800 5050","hint":"Línea Azul"}
+  ],
+  "VN": [
+    {"topic":"people","name":"Children and young people","number":"111"}
+  ],
+  "VU": [
+    {"topic":"people","name":"Children and young people","number":"087777","hint":"Vanuatu Youth Toll-Free Helpline"}
+  ],
+  "ZA": [
+    {"topic":"people","name":"Children and young people","number":"116","hint":"Childline South Africa"}
+  ],
+  "ZM": [
+    {"topic":"health","name":"Suicide and crisis support","number":"096 026 4040"},
+    {"topic":"people","name":"Children and young people","number":"116","hint":"Childline Zambia"}
+  ],
+  "ZW": [
+    {"topic":"people","name":"Children and young people","number":"116","hint":"Childline Zimbabwe"}
+  ]
+}

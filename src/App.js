@@ -1,11 +1,13 @@
-import './App.css';
+import { ThemeProvider } from '@mui/material/styles';
+import theme from './theme';
 import Home from './Components/Home';
+import './App.css';
 
 function App() {
   return (
-    <div className="App">
+    <ThemeProvider theme={theme}>
       <Home />
-    </div>
+    </ThemeProvider>
   );
 }
 

@@ -1,72 +1,44 @@
-# Live Link
-https://irfan-intouch-assignment.netlify.app/
-# Getting Started with Create React App
+# Contact Management
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Emergency numbers and helplines by country, next to your own contacts, in the browser.
 
-## Available Scripts
+Live site: https://irfan-intouch-assignment.netlify.app/
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- Police, ambulance and fire numbers for 217 countries, opening on the one that matches your time zone
+- Helplines for 135 countries: mental health, children, women, travel, gas leaks, fraud and more
+- Save any number to your own contacts
+- Search by name, email, phone number (any format) or notes. Press `/` to jump to search.
+- A–Z index for jumping to any letter
+- Turn through contacts with the arrow buttons or the left and right arrow keys
+- Write notes directly on a contact's page
+- Sorting, and filters for favourites and contacts with no phone number
+- Add, edit and delete contacts, with undo after deleting
+- Select several contacts to copy their emails, favourite, export or delete them
+- Label contacts (Family, Work and so on) one at a time or in bulk, and filter by label
+- Birthdays with a countdown, and a list sorted by who is next
+- Import from CSV, including files from Google Contacts and Outlook, skipping people already there
+- Export to CSV, or share one contact as a QR code or contact card (`.vcf`)
+- Call, email or copy details in one click
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Contacts are saved in the browser's local storage and never leave the device.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Emergency numbers are in `src/emergency_numbers.json`. A number is only included when at least two
+of three public lists give it: [Wikipedia](https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers),
+[Android](https://source.android.com/docs/core/connect/emergency-number-db) and
+[Microsoft Teams](https://learn.microsoft.com/en-us/microsoftteams/emergency-numbers-reference).
+Countries where they disagree are left out.
 
-### `npm test`
+Helplines are in `src/helplines.json`. Entries with a `source` were found on that official page. The
+rest are members of [Child Helpline International](https://childhelplineinternational.org/helplines/)
+or appear in two public lists. Numbers were last compared on 25 December 2026.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Development
 
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```
+npm install
+npm start        # http://localhost:3000
+npm test
+npm run build
+```
